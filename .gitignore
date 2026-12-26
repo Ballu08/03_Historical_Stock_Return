@@ -1,0 +1,10 @@
+# Compiled executables
+stock_return
+test_stock_return
+
+# Object files
+*.o
+
+# Core dumps
+core
+core.*
